@@ -56,3 +56,14 @@ body{font-feature-settings:"ss01" on,"cv11" on}
 .site-footer a{transition:color .18s!important}.site-footer a:hover{color:#e7b85d!important}
 :focus-visible{outline:3px solid #7666c966!important;outline-offset:4px}
 @media(max-width:640px){.site-header{min-height:68px!important}.service-row:hover{padding-inline:5px!important}.art-card{border-radius:14px!important}}
+
+/* Firework Studios — finishing details and accessibility */
+:where(.main-nav a,.header-cta,.round-link,.contact-button,.menu-toggle){transition:color .2s,background .2s,border-color .2s,transform .2s,box-shadow .2s!important}
+.work-visual{border-radius:20px!important;overflow:hidden!important}
+.work-card:hover .work-visual{transform:translateY(-3px)!important}
+.service-row{transition:background .2s,padding .2s!important}
+.tags span{transition:background .2s,border-color .2s!important}
+.contact-button{box-shadow:0 10px 25px #24223a22!important}
+:where(a,button,input,textarea,select):focus-visible{outline:3px solid #7666c966!important;outline-offset:4px!important}
+@media(max-width:900px){.hero{min-height:0!important;padding-top:58px!important}.about-section{gap:7%!important;padding-inline:8%!important}.section{padding-block:90px!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
