@@ -85,3 +85,15 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,sans-serif!importan
 .contact-button{background:linear-gradient(110deg,var(--fw-blue),var(--fw-violet))!important;border-radius:999px!important}
 .site-footer{background:#20284a!important;color:#fff!important}
 @media(max-width:640px){.hero{padding:52px 22px 26px!important}.hero h1{font-size:clamp(58px,15vw,88px)!important}.intro-band{padding:60px 24px!important}}
+
+
+/* Firework layout balance: maintain the art direction without oversized empty space */
+.hero{min-height:0!important;display:grid!important;grid-template-columns:minmax(0,1.05fr) minmax(320px,.95fr)!important;align-items:center!important;gap:clamp(24px,4vw,64px)!important}
+.hero-copy{min-width:0!important}.hero-art{min-width:0!important;min-height:450px!important}
+.hero h1{font-size:clamp(66px,8.6vw,116px)!important}
+.hero-bottom{display:flex!important;align-items:center!important;gap:24px!important}
+.intro-band{padding:clamp(58px,7vw,88px) clamp(24px,7vw,100px)!important}
+.section,.work-section{padding:clamp(64px,8vw,104px) clamp(22px,7vw,100px)!important}
+.work-grid{gap:clamp(18px,2.5vw,32px)!important}
+.work-visual{min-height:260px!important}
+@media(max-width:820px){.hero{grid-template-columns:1fr!important}.hero-art{min-height:350px!important}.hero h1{font-size:clamp(60px,13vw,96px)!important}}
